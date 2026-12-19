@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>食物升糖比較室｜GI 與 GL</title>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>食物升糖比較室｜GI 與 GL 病人友善版</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f7f7ef;color:#193e34;font:16px/1.65 system-ui,"PingFang TC",sans-serif}header,main,footer{width:min(1060px,92%);margin:auto}header,nav,.row,.tags{display:flex;align-items:center;justify-content:space-between;gap:12px}header{padding:20px 0;border-bottom:1px solid #d6ded3}header b{font-size:19px}header b:before{content:"";display:inline-block;width:21px;height:21px;border-radius:20px 1px;background:#40835c;vertical-align:-3px;margin-right:9px}nav{gap:26px}a{color:#23634b;text-underline-offset:4px}nav a{text-decoration:none;font-size:15px}button,select,input{font:inherit;color:inherit;cursor:pointer}button,select{border:1px solid #cdd9d0;border-radius:12px;background:white;padding:8px 15px}button:hover,button[aria-pressed=true]{background:#195440;color:white}h1,h2,h3,p{margin:0}h1{font-size:clamp(30px,4.1vw,48px);letter-spacing:-.04em;line-height:1.3;margin:8px 0}h2{font-size:25px;margin-bottom:12px}p,small{color:#50675e}small{font-size:14px}.intro{padding:34px 0 22px}.ey{color:#42745a;font:bold 13px system-ui;letter-spacing:2px}.tags{justify-content:flex-start;flex-wrap:wrap;gap:8px;margin-bottom:18px}.tags button{border-radius:30px;font-size:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}article,details,.panel{border:1px solid #dae1d7;background:white;border-radius:21px;padding:22px 26px;min-width:0}article{--color:#237459;--bg:#eaf4ea;position:relative}article+article{--color:#ad5a2b;--bg:#fff1df}select{min-width:0;width:100%;font-size:20px;font-weight:700;padding:9px}article .row>b:first-child{color:white;background:var(--color);border-radius:50%;text-align:center;flex:0 0 36px;line-height:36px}.visual{display:flex;align-items:center;justify-content:space-around;background:var(--bg);border-radius:16px;margin:16px 0;padding:10px 4px}.visual svg{width:48%;max-width:185px}.metric strong{font-size:50px;line-height:1.2;display:block;color:var(--color);font-variant-numeric:tabular-nums}.metric{font-weight:600}.metric span{font-size:14px}.gi{border-bottom:1px solid #e1e7de;padding-bottom:13px;margin-bottom:14px}.gi b{font-size:18px}input{accent-color:var(--color)}input[type=number]{width:75px;text-align:center;border:1px solid #abbfb2;padding:5px 0;border-radius:9px;font-weight:700}input[type=range]{width:100%;margin:12px 0 0;height:24px}.steps{display:flex;justify-content:space-between}.steps button{padding:4px 7px;border:0;font-size:14px;background:var(--bg);color:var(--color)}.math{margin-top:12px;font-size:14px;text-align:center}.result{background:#174b3c;color:white;border-radius:18px;padding:21px 26px;margin:16px 0 10px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:16px}.result small{color:#d6eadb}.bar{display:grid;grid-template-columns:20px 1fr 50px;align-items:center;gap:8px}.bar i{background:#ffffff20;border-radius:7px}.bar em{display:block;height:12px;border-radius:7px;background:#97dfb3}.bar+.bar em{background:#ffbc85}section{margin:36px 0}.panel h3{margin:14px 0 6px}details{margin:10px 0;padding:16px 22px}summary{cursor:pointer;font-weight:700}details p,details a{margin-top:10px;display:block}footer{padding-bottom:36px}.hint{font-size:14px}.tools{display:flex;gap:8px;flex-wrap:wrap}.tools input{min-width:0;max-width:100%;padding:9px;border:1px solid #cdd9d0;border-radius:10px}.tools select{width:auto;font-size:16px}table{width:100%;border-collapse:collapse;margin-top:15px}td,th{text-align:left;padding:9px 5px;border-bottom:1px solid #e2e7df}td button{padding:5px 10px;margin:2px}td:last-child,th:last-child{text-align:right}th{font-size:14px}html{scroll-behavior:smooth}
 @media(max-width:720px){header{flex-wrap:wrap;padding:13px 0}nav{gap:14px}nav a,nav button{font-size:14px}nav button{padding:4px 10px}.intro{padding:22px 0 16px}.grid{gap:9px}article{padding:10px;border-radius:15px}article .row:first-child{gap:4px}article .row>b:first-child{flex-basis:23px;line-height:23px;font-size:13px}select{font-size:15px;padding:8px 0}.visual{flex-direction:column;margin:10px 0}.visual svg{width:92%;height:86px}.metric{text-align:center;font-size:14px}.metric strong{font-size:35px}.gi,.qty{flex-direction:column;gap:2px;font-size:14px}.gi b{font-size:16px}.steps{display:grid;grid-template-columns:1fr 1fr;gap:5px}.steps button{padding:6px 0}.result{grid-template-columns:1fr;padding:16px}.panel{padding:14px}.tags button{padding:7px 10px;font-size:14px}td,th{font-size:14px;padding:8px 2px}td button{padding:5px 8px}.math{font-size:13px}.tools input{width:52%}.hint{font-size:13px}}
@@ -10,14 +10,31 @@
 @media(max-width:850px){header{flex-wrap:wrap}nav{gap:12px;flex-wrap:wrap}}
 @media(max-width:540px){nav{width:100%;display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}nav .manual{grid-column:1/3;justify-content:center;grid-row:1}nav button{grid-column:3;grid-row:1}nav a:not(.manual){padding:6px 0}}
 @media print{nav{display:none}}
+.modes,.picks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:12px 0}
+.modes button,.picks button{font-size:15px;padding:9px 2px;line-height:1.5;min-height:43px;border-radius:9px}
+.modes button[aria-pressed=true],.picks button:hover{background:var(--color);color:white}
+.fields{font-size:15px;line-height:1.7;color:#364f45}.field,.check{display:flex;align-items:center;justify-content:space-between;gap:5px;margin:9px 0;flex-wrap:wrap}.check{justify-content:start}.field span{white-space:nowrap}
+.field input[type=number]{width:94px;font-size:17px;margin-right:6px;cursor:text}.check input{width:20px;height:20px}
+.fields select{font-size:16px;width:auto;margin-left:10px}
+.calc{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;overflow-wrap:anywhere}.calc strong{font-size:23px;color:var(--color)}.calc small:empty{display:none}
+article details{padding:10px 14px;font-size:14px;border-radius:11px;overflow-wrap:anywhere}
+.shortcut{display:flex;justify-content:center;gap:12px;align-items:center;flex-wrap:wrap;margin:15px auto}.shortcut button{background:#184d3f;color:white}.shortcut button:disabled{opacity:.5}
+.printmode{display:none}.metric strong{font-size:42px;overflow-wrap:anywhere}.metric{min-width:0}.bar{grid-template-columns:20px 1fr 76px}.foodname{margin:10px 0}.picks button{background:var(--bg);border:0}
+@media(max-width:970px){.modes,.picks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){#cards{grid-template-columns:1fr}article{padding:16px}.visual{flex-direction:row}.visual svg{width:42%;height:96px}.metric strong{font-size:38px}.foodname{min-height:0;font-size:16px}article select{font-size:16px}.fields,.modes button,.picks button{font-size:15px}.calc strong{font-size:21px}.picks{grid-template-columns:repeat(4,minmax(0,1fr))}.tags button{min-height:42px}.result{gap:6px}#foods .ref{font-size:12px}.shortcut{gap:5px}.shortcut small{text-align:center}}
+@media print{.modes,.picks,.fields,.shortcut,.tags,nav,article .row:first-child,article details{display:none}.printmode{display:block;text-align:center}#cards{grid-template-columns:1fr 1fr}.visual{flex-direction:row}.metric strong{font-size:25px}.intro{padding:5px}#foods a:after{content:none}}
+
+.calc{padding:0 4px}.field input{background:white}.field,.check{font-size:16px}.modes button{font-weight:600}.datahint{margin:12px 0;padding:12px 16px;background:#edf5ed;border-radius:10px;font-size:15px}
+#cards article{scroll-margin-top:10px}.quicklink{font-size:14px;display:block;text-align:center;margin-top:10px}
+@media(min-width:721px){.quicklink{display:none}}@media print{.quicklink,.datahint{display:none}.calc{font-size:12px}.result{break-inside:avoid}#cards .calc small{font-size:11px}.calc strong{font-size:17px}}
 </style>
 <header><b>食物升糖比較室</b><nav><a class="manual" href="manual.html">操作手冊</a><a href="#foods">115 筆食物</a><a href="#guide">GI 與 GL</a><a href="#check">原圖查證</a><button onclick="print()">列印</button></nav></header>
-<main><div class="intro"><div class="ey">GI × GL　／　飲食衛教</div><h1>哪一份食物的升糖負荷較高？</h1><p>選兩種食物，調整吃下的醣量，看看份量如何改變升糖負荷（GL）。</p></div>
-<p class="hint">比較情境　·　點選「同醣量」會將 B 的醣量調成與 A 相同</p><div class="tags" id="presets"></div><div class="grid" id="cards"></div>
-<div class="result" aria-live="polite"><div><h3 id="answer"></h3><small id="why"></small></div><div id="bars"></div></div>
-<p class="hint">僅白飯與糙米飯的平均值選項提供碗數，依台灣主食代換以 ¼ 碗約含 15 克醣粗估，含水量和纖維會影響實際可利用醣量。其他食物請依實際可利用醣量調整，圖示只代表食物種類。GL 無法換算成血糖上升多少 mg/dL。</p>
-<section id="guide"><h2>看懂兩個數字</h2><div class="grid"><div class="panel"><h3>GI　升糖指數</h3><p>固定可利用醣量（通常 50 克），比較吃下食物與葡萄糖後兩小時的血糖增量曲線下面積，以葡萄糖為 100。GI 反映相對反應大小，無法單獨告訴你多久達到高峰。</p><h3>低 ≤55　中 56–69　高 ≥70</h3></div><div class="panel"><h3>GL　升糖負荷</h3><p>GL ＝ GI × 這一份的可利用醣克數 ÷ 100。可利用醣包含可消化的澱粉與糖，不能直接填入食物重量或只填營養標示的「糖」。同一食物吃兩倍，估算 GL 也會加倍。</p><h3>低 ≤10　中 11–19　高 ≥20</h3></div></div><p class="hint">採常用整數分級，GL 先以未取整值計算，再四捨五入至整數顯示與分級。分界僅供比較，沒有個人安全上限的意義。</p></section>
-<section id="foods" class="panel"><h2>食物查詢 <small id="count"></small></h2><p>共 24 筆國際平均值和 91 筆特定樣本。同名食物可能有多筆。此處統一假設吃進 15 克可利用醣，方便比較，並非每 100 克食物或平常一份的 GL。選 A 或 B 可帶入上方試算，醣量會重設為 15 克。</p><div class="tools"><select id="cat" aria-label="食物類別"><option value="">全部類別</option></select><select id="year" aria-label="來源"><option value="">所有來源</option><option value="avg">2008 平均</option><option value="sample">2021 樣本</option><option value="tw">台灣研究</option></select><input type=search id="query" placeholder="搜尋食物、地區或編號" aria-label="搜尋食物"><select id="filter" aria-label="篩選 GI"><option value="">全部 GI</option><option>低</option><option>中</option><option>高</option></select><button id="sort">GI 由低到高</button><button id="clear">清除篩選</button></div><table><thead><tr><th>食物</th><th>GI</th><th>GL<br>15 g 醣</th><th>帶入比較</th></tr></thead><tbody id="list"></tbody></table><small>每列可點來源核對，# 為 2021 附表 1 的食物編號，地區指研究地點。GI 後的 ± 為原表標準誤，並非個人血糖變化範圍。2021 原表的 GL 以各食物類別的不同標準醣量估算，本站為了公平比較，另以相同 15 克醣重算。2021 系統性回顧顯示，米飯、麵包等品項的 GI 差異很大。實際產品可查雪梨大學資料庫。</small></section>
+<main><div class="intro"><div class="ey">GI × GL　／　病人友善版</div><h1>哪一份食物的升糖負荷較高？</h1><p>先選食物，再點選吃了幾碗、幾片或幾顆。系統會估算可利用醣量與升糖負荷（GL）。</p></div>
+<p class="hint">快速示範　·　米飯與香蕉份量用生活單位，其他情境用指定醣量。</p><div class="tags" id="presets"></div><div class="grid" id="cards"></div>
+<div class="shortcut" id="compare"><button id="same" onclick="equalize()">同醣量</button><small>將 B 切到專業模式，套用 A 的醣量。</small><button onclick="preset(0)">重設比較</button></div><div class="result" aria-live="polite"><div><h3 id="answer"></h3><small id="why"></small></div><div id="bars"></div></div>
+<p class="hint">生活單位依示例重量換算，實際大小與水分會影響結果。包裝食品優先讀標示。GL 不能預測血糖會上升多少 mg/dL，請勿據此調藥。<a href="manual.html#start">四種輸入方式</a></p>
+<section id="guide"><h2>看懂兩個數字</h2><div class="grid"><div class="panel"><h3>GI　升糖指數</h3><p>固定可利用醣量（通常 50 克），比較吃下食物與葡萄糖後兩小時的血糖增量曲線下面積，以葡萄糖為 100。GI 反映相對反應大小，無法單獨告訴你多久達到高峰。</p><h3>低 ≤55　中 56–69　高 ≥70</h3></div><div class="panel"><h3>GL　升糖負荷</h3><p>GL ＝ GI × 這一份的可利用醣克數 ÷ 100。可利用醣包含可消化的澱粉與糖，不能直接填入食物重量或只填營養標示的「糖」。同一食物吃兩倍，估算 GL 也會加倍。</p><h3>低 ≤10　中 11–19　高 ≥20</h3></div></div><p class="hint">採常用整數分級，顯示的醣量經四捨五入，GL 先以未取整值計算，再四捨五入至整數顯示與分級。分界僅供比較，沒有個人安全上限的意義。</p></section>
+<section id="foods" class="panel"><h2>食物查詢 <small id="count"></small></h2><p>共 24 筆國際平均值和 91 筆特定樣本。同名食物可能有多筆。此處統一假設吃進 15 克可利用醣，方便比較，並非每 100 克食物或平常一份的 GL。按 A 或 B 會以該食物的生活示例份量重新試算，請再確認實際吃了多少。</p><div class="datahint">每列品名下方列出示例份量與醣量。55 筆由試驗份量回推，59 筆採同類成分估算，1 筆發酵乳用同類總醣粗估。<a href="carbs.csv" download>下載 115 筆醣量核對表（CSV）</a> · <a href="manual.html#limits">查閱限制</a></div><div class="tools"><select id="cat" aria-label="食物類別"><option value="">全部類別</option></select><select id="year" aria-label="來源"><option value="">所有來源</option><option value="avg">2008 平均</option><option value="sample">2021 樣本</option><option value="tw">台灣生產</option></select><input type=search id="query" placeholder="搜尋食物、生產地或編號" aria-label="搜尋食物"><select id="filter" aria-label="篩選 GI"><option value="">全部 GI</option><option>低</option><option>中</option><option>高</option></select><button id="sort">GI 由低到高</button><button id="clear">清除篩選</button></div><table><thead><tr><th>食物</th><th>GI</th><th>GL<br>15 g 醣</th><th>帶入比較</th></tr></thead><tbody id="list"></tbody></table><small>每列可點來源核對，# 為 2021 附表 1 的食物編號，地區依原表指食品生產地。GI 後的 ± 為原表標準誤，並非個人血糖變化範圍。2021 原表的 GL 以各食物類別的不同標準醣量估算，本站為了公平比較，另以相同 15 克醣重算。2021 系統性回顧顯示，米飯、麵包等品項的 GI 差異很大。實際產品可查雪梨大學資料庫。</small></section>
 <section id="check"><h2>原圖與貼文查證</h2>
 <details open><summary>如何判讀 2008 平均值與 2021 樣本？</summary><p>以米飯為例，2008 年的白飯平均 GI 73、糙米飯 68。2021 年附表收錄的義大利 Carnaroli 白飯為 64（#653），澳洲 Doongara 糙米飯為 51（#617），另一款糙米飯煮 25 分鐘為 72（#619）。三者來自不同測試，無法把差異全歸於精製程度。</p><p>同為 Dor 地瓜，水煮去皮切片 20 分鐘為 47（#1885），帶皮烘烤 175°C、45 分鐘為 83（#1874）。品種、切法、帶皮與否和烹調條件都需要一起看。2021 是資料彙整年份，個別測試可能更早。</p></details>
 <details><summary>花生、原味優格和綠豆湯怎麼查？</summary><p>原圖花生 GI 14、原味優格 GI 14 不能直接套用到所有產品。花生一般食用量的可利用醣少，留意總熱量。優格須區分配方及是否加糖。綠豆資料為壓力鍋烹煮的豆粒，不能代表加糖綠豆湯。未能對應的食物不以零代替。</p></details>
@@ -25,7 +42,7 @@
 <details><summary>為什麼不能直接用圖上的 GL？</summary><p>烤馬鈴薯在文字中是 GI 85、GL 26，圖片卻列成 GI 26、GL 85。玉米片也疑似顛倒。香蕉兩欄都寫 52，卻標為中 GL，依門檻 52 已屬高。不能把整張表對調就當作修正。</p><p>以葡萄乾為例，若 GI 為 64，GL 28 需要約 44 克可利用醣。缺少相符的醣量資料，無法確認圖示 ¼ 杯就有這樣的負荷。本站不沿用這些份量數值，也區分水煮和烘烤的馬鈴薯。</p></details>
 <details><summary>水果、果汁與果乾怎麼選？</summary><p>一般優先選完整水果，保留纖維，也較有飽足感。無加糖果汁仍含醣，果乾體積小，容易一次吃多。「柳橙與果汁」是不同醣量的示範，按「同醣量」可單獨比較 GI 的影響。</p></details>
 <details><summary>低 GI 可以不限量吃嗎？</summary><p>仍要看總醣量、熱量和整餐營養。可搭配非澱粉蔬菜與蛋白質，優先選少加工的全穀。混合餐、活動量和用藥都會影響實測血糖。若有糖尿病或腎臟病，請與醫師、營養師討論個別份量，勿依 GL 自行調整用藥。</p></details>
-<details><summary>查證來源與資料庫</summary><a href="https://toitumisterapeudid.ee/wp-content/uploads/2026/01/SupplementalTable1.pdf">2021 國際表附表 1（PDF）｜以編號查找特定樣本</a><a href="https://pubmed.ncbi.nlm.nih.gov/28972240/">Tey 等（2017）｜芭樂及木瓜的切塊與果泥研究</a>
+<details><summary>查證來源與資料庫</summary><a href="manual.html#references">操作手冊｜GI、食物成分資料與台灣標示依據</a><a href="https://toitumisterapeudid.ee/wp-content/uploads/2026/01/SupplementalTable1.pdf">2021 國際表附表 1（PDF）｜以編號查找特定樣本</a><a href="https://pubmed.ncbi.nlm.nih.gov/28972240/">Tey 等（2017）｜芭樂及木瓜的切塊與果泥研究</a>
 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2584181/#T1">Atkinson 等，Diabetes Care（2008）｜食物 GI 平均值，表 1</a>
 <a href="https://pubmed.ncbi.nlm.nih.gov/34258626/">國際 GI 與 GL 表系統性回顧（2021）｜品種與製程差異</a>
 <a href="https://glycemicindex.com/2019/08/perspectives-with-dr-alan-barclay-7/">雪梨大學 GI 團隊｜GI 測定方法</a>
@@ -58,33 +75,223 @@ body='<ellipse cx="100" cy="63" rx="82" ry="20" fill="#a8c8bf"/><ellipse cx="100
 for(let k=0;k<235;k++){let t=r()*6.28,d=Math.sqrt(r()),x=100+73*d*Math.cos(t),y=54+34*d*Math.sin(t);body+='<ellipse transform="translate('+x+' '+y+') rotate('+r()*180+')" rx="7" ry="3.8" fill="'+(i==18?'#a55240':fill)+'" stroke="#885021" stroke-opacity=".23"/>'}
 body+='<path d="M17 61Q100 95 183 61Q172 110 100 111Q29 110 17 61" fill="#39776c"/><path d="M17 61Q100 95 183 61L178 73Q100 105 22 73" fill="#fffcf2"/><path d="M50 92Q102 111 150 92" stroke="#add4bd" stroke-width="3" fill="none"/>'}
 return '<svg aria-hidden="true" viewBox="0 0 200 125"><ellipse cx="100" cy="110" rx="64" ry="8" fill="#304936" opacity=".11"/>'+body+'</svg>'}
-const sides=['A','B'],cache={};
-$('presets').innerHTML=cases.map((c,j)=>'<button onclick="preset('+j+')">'+c[0]+'</button>').join('')+'<button onclick="equalize()">同醣量</button>';
+const foods=[["碗", 200, "煮熟的飯，家用飯碗", 0.5, 28.29, "USDA SR28 20051", "同類成分估算", "Rice, white, medium-grain, enriched, cooked · 每 100 g 總碳水 28.59 g − 纖維 0.3 g", "採中粒熟白飯。台灣代換表的 ¼ 碗 15 克是總醣粗估，煮飯用水不同會改變每克飯的含醣量。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 21.71, "USDA SR28 20041", "同類成分估算", "Rice, brown, medium-grain, cooked · 每 100 g 總碳水 23.51 g − 纖維 1.8 g", "採中粒熟糙米。水分與纖維讓每碗的估值和主食代換量有差異。", "U", false],
+["杯", 234, "清水煮好後的燕麥粥", 1, 10.3, "USDA SR28 08121", "同類成分估算", "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt · 每 100 g 總碳水 12 g − 纖維 1.7 g", "", "U", false],
+["杯", 234, "清水煮好後的燕麥粥", 1, 9.97, "USDA SR28 08123", "同類成分估算", "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved) · 每 100 g 總碳水 11.67 g − 纖維 1.7 g", "", "U", false],
+["顆", 150, "小蘋果，去核可食重", 1, 12.6, "台灣成分表 D32004", "同類成分估算", "蘋果平均值(混色) · 每 100 g 總碳水 13.9 g − 纖維 1.3 g", "成分樣本為去皮混色蘋果。", "T", false],
+["顆", 130, "去皮去籽", 1, 8.9, "台灣成分表 D3600101", "同類成分估算", "柳橙 · 每 100 g 總碳水 11 g − 纖維 2.1 g", "", "T", false],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 10.4, "台灣成分表 O0100401", "同類成分估算", "柳橙汁(100%) · 每 100 g 總碳水 10.7 g − 纖維 0.3 g", "", "T", true],
+["根", 118, "中型香蕉，去皮", 1, 20.5, "台灣成分表 D08001", "同類成分估算", "北蕉平均值 · 每 100 g 總碳水 22.1 g − 纖維 1.6 g", "", "T", false],
+["份", 100, "煮好後的地瓜，不含額外糖漿", 1, 15.22, "USDA SR28 11510", "同類成分估算", "Sweet potato, cooked, boiled, without skin · 每 100 g 總碳水 17.72 g − 纖維 2.5 g", "", "U", false],
+["顆", 150, "去皮熟重", 1, 18.21, "USDA SR28 11367", "同類成分估算", "Potatoes, boiled, cooked without skin, flesh, without salt · 每 100 g 總碳水 20.01 g − 纖維 1.8 g", "", "U", false],
+["杯", 124, "煮熟瀝乾，鬆裝", 1, 29.06, "USDA SR28 20121", "同類成分估算", "Pasta, cooked, enriched, without added salt · 每 100 g 總碳水 30.86 g − 纖維 1.8 g", "", "U", false],
+["杯", 117, "煮熟瀝乾，鬆裝", 1, 26.17, "USDA SR28 20125", "同類成分估算", "Pasta, whole-wheat, cooked · 每 100 g 總碳水 30.07 g − 纖維 3.9 g", "", "U", false],
+["杯", 28, "乾脆片，不含牛奶", 1, 80.8, "USDA SR28 08020", "同類成分估算", "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes · 每 100 g 總碳水 84.1 g − 纖維 3.3 g", "", "U", false],
+["片", 30, "薄片示例，不含抹醬", 1, 45.6, "台灣成分表 Q1000101", "同類成分估算", "土司 · 每 100 g 總碳水 48.6 g − 纖維 3 g", "", "T", false],
+["片", 30, "薄片示例，不含抹醬", 1, 45.0, "台灣成分表 Q1000201", "同類成分估算", "土司(含全穀粉) · 每 100 g 總碳水 49.2 g − 纖維 4.2 g", "", "T", false],
+["碗", 200, "煮好的粥，濃稠度會影響結果", 1, 14.7, "日本成分表 01093", "同類成分估算", "白米全粥 · 可利用醣質量計", "", "J1093", false],
+["杯", 157, "煮熟大麥", 1, 24.42, "USDA SR28 20006", "同類成分估算", "Barley, pearled, cooked · 每 100 g 總碳水 28.22 g − 纖維 3.8 g", "", "U", false],
+["小份", 80, "熟豆，無額外糖水；罐頭依品名瀝乾", 1, 19.82, "USDA SR28 16057", "同類成分估算", "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt · 每 100 g 總碳水 27.42 g − 纖維 7.6 g", "", "U", false],
+["小份", 80, "熟豆，無額外糖水；罐頭依品名瀝乾", 1, 15.4, "USDA SR28 16033", "同類成分估算", "Beans, kidney, red, mature seeds, cooked, boiled, without salt · 每 100 g 總碳水 22.8 g − 纖維 7.4 g", "", "U", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 11.6, "台灣成分表 D2100403", "同類成分估算", "金煌芒果 · 每 100 g 總碳水 13 g − 纖維 1.4 g", "借用台灣金煌芒果，品種有差異。", "T", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 12.5, "台灣成分表 D11002", "同類成分估算", "鳳梨平均值(雜交種) · 每 100 g 總碳水 13.6 g − 纖維 1.1 g", "", "T", false],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 12.1, "台灣成分表 O0101301", "同類成分估算", "蘋果汁(100%) · 每 100 g 總碳水 12.2 g − 纖維 0.1 g", "", "T", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 4.96, "USDA SR28 01085", "同類成分估算", "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim) · 每 100 g 總碳水 4.96 g − 纖維 0 g", "", "U", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 4.8, "台灣成分表 L01021", "同類成分估算", "全脂鮮乳平均值 · 每 100 g 總碳水 4.8 g − 纖維 0 g", "", "T", true],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 28.29, "USDA SR28 20051", "同類成分估算", "Rice, white, medium-grain, enriched, cooked · 每 100 g 總碳水 28.59 g − 纖維 0.3 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 27.77, "USDA SR28 20045", "同類成分估算", "Rice, white, long-grain, regular, enriched, cooked · 每 100 g 總碳水 28.17 g − 纖維 0.4 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 27.77, "USDA SR28 20045", "同類成分估算", "Rice, white, long-grain, regular, enriched, cooked · 每 100 g 總碳水 28.17 g − 纖維 0.4 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 23.98, "USDA SR28 20037", "同類成分估算", "Rice, brown, long-grain, cooked · 每 100 g 總碳水 25.58 g − 纖維 1.6 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 23.98, "USDA SR28 20037", "同類成分估算", "Rice, brown, long-grain, cooked · 每 100 g 總碳水 25.58 g − 纖維 1.6 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 23.98, "USDA SR28 20037", "同類成分估算", "Rice, brown, long-grain, cooked · 每 100 g 總碳水 25.58 g − 纖維 1.6 g", "用長粒糙米近似未精製紅米，品種不同。", "U", false],
+["碗", 200, "煮熟的飯，家用飯碗", 0.5, 20.09, "USDA SR28 20055", "同類成分估算", "Rice, white, glutinous, unenriched, cooked · 每 100 g 總碳水 21.09 g − 纖維 1 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["碗", 200, "煮好的粥，濃稠度會影響結果", 1, 10.0, "2021 附表 1 #659", "試驗份量回推", "250 g 試驗食物含 25 g 可利用醣", "限原研究的米水配比，不代表所有稀飯。", "P", false],
+["包", 20, "乾薏仁，烹煮前秤量", 1, 64.4, "台灣成分表 A1000101", "同類成分估算", "薏仁 · 每 100 g 總碳水 66.2 g − 纖維 1.8 g", "試驗重量未確認乾濕，使用台灣生薏仁。切勿輸入熟重。", "T", false],
+["杯", 174, "煮熟小米", 1, 29.58579882, "2021 附表 1 #563", "試驗份量回推", "169 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["碗", 200, "煮好的粥，濃稠度會影響結果", 1, 9.09090909, "2021 附表 1 #566", "試驗份量回推", "550 g 試驗食物含 50 g 可利用醣", "試驗小米與水約 1 比 9。", "P", false],
+["杯", 185, "煮熟藜麥", 1, 18.5, "USDA SR28 20137", "同類成分估算", "Quinoa, cooked · 每 100 g 總碳水 21.3 g − 纖維 2.8 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 185, "煮熟藜麥", 1, 18.5, "USDA SR28 20137", "同類成分估算", "Quinoa, cooked · 每 100 g 總碳水 21.3 g − 纖維 2.8 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 157, "煮熟大麥", 1, 24.42, "USDA SR28 20006", "同類成分估算", "Barley, pearled, cooked · 每 100 g 總碳水 28.22 g − 纖維 3.8 g", "採熟珍珠大麥近似，整粒大麥加工及纖維不同。", "U", false],
+["杯", 234, "清水煮好後的燕麥粥", 1, 10.3, "USDA SR28 08121", "同類成分估算", "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt · 每 100 g 總碳水 12 g − 纖維 1.7 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 234, "清水煮好後的燕麥粥", 1, 10.3, "USDA SR28 08121", "同類成分估算", "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt · 每 100 g 總碳水 12 g − 纖維 1.7 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 234, "清水煮好後的燕麥粥", 1, 9.97, "USDA SR28 08123", "同類成分估算", "Cereals, oats, instant, fortified, plain, prepared with water (boiling water added or microwaved) · 每 100 g 總碳水 11.67 g − 纖維 1.7 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 28, "乾脆片，不含牛奶", 1, 80.8, "USDA SR28 08020", "同類成分估算", "Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes · 每 100 g 總碳水 84.1 g − 纖維 3.3 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 176, "煮熟瀝乾的米粉", 1, 23.01, "USDA SR28 20134", "同類成分估算", "Rice noodles, cooked · 每 100 g 總碳水 24.01 g − 纖維 1 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 176, "煮熟瀝乾的米粉", 1, 23.01, "USDA SR28 20134", "同類成分估算", "Rice noodles, cooked · 每 100 g 總碳水 24.01 g − 纖維 1 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 176, "煮熟瀝乾的米粉", 1, 23.01, "USDA SR28 20134", "同類成分估算", "Rice noodles, cooked · 每 100 g 總碳水 24.01 g − 纖維 1 g", "使用熟米粉近似，實際含玉米澱粉。", "U", false],
+["杯", 176, "煮熟瀝乾的米粉", 1, 23.01, "USDA SR28 20134", "同類成分估算", "Rice noodles, cooked · 每 100 g 總碳水 24.01 g − 纖維 1 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 114, "煮熟瀝乾", 1, 24.5, "日本成分表 01128", "同類成分估算", "煮熟蕎麥麵 · 可利用醣質量計", "用類似食物代估，無法直接採用原試驗重量。", "J1128", false],
+["份", 200, "烏龍麵熟重，不含湯", 1, 19.5, "日本成分表 01039", "同類成分估算", "煮熟烏龍麵 · 可利用醣質量計", "用類似食物代估，無法直接採用原試驗重量。", "J1039", false],
+["束", 75, "乾麵，烹煮前秤量", 1, 72.7, "台灣成分表 A0351101", "同類成分估算", "乾麵條 · 每 100 g 總碳水 74.6 g − 纖維 1.9 g", "此為乾麵重量，煮熟吸水會增重。", "T", false],
+["杯", 124, "煮熟瀝乾，鬆裝", 1, 29.06, "USDA SR28 20121", "同類成分估算", "Pasta, cooked, enriched, without added salt · 每 100 g 總碳水 30.86 g − 纖維 1.8 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["杯", 117, "煮熟瀝乾，鬆裝", 1, 26.17, "USDA SR28 20125", "同類成分估算", "Pasta, whole-wheat, cooked · 每 100 g 總碳水 30.07 g − 纖維 3.9 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["片", 30, "薄片示例，不含抹醬", 1, 41.08463435, "2021 附表 1 #246", "試驗份量回推", "121.7 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["片", 30, "薄片示例，不含抹醬", 1, 31.25, "2021 附表 1 #320", "試驗份量回推", "80 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["片", 30, "薄片示例，不含抹醬", 1, 42.84490146, "2021 附表 1 #219", "試驗份量回推", "116.7 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["片", 30, "薄片示例，不含抹醬", 1, 46.6853408, "2021 附表 1 #226", "試驗份量回推", "107.1 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["片", 30, "薄片示例，不含抹醬", 1, 35.94, "USDA SR28 28397", "同類成分估算", "Bread, multi-grain (includes whole-grain) · 每 100 g 總碳水 43.34 g − 纖維 7.4 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["份", 100, "煮好後的地瓜，不含額外糖漿", 1, 21.27659574, "2021 附表 1 #1885", "試驗份量回推", "235 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["份", 100, "煮好後的地瓜，不含額外糖漿", 1, 28.9017341, "2021 附表 1 #1874", "試驗份量回推", "173 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["份", 100, "煮好後的地瓜，不含額外糖漿", 1, 28.9017341, "2021 附表 1 #1900", "試驗份量回推", "173 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["杯", 132, "蒸熟切片，去皮", 1, 29.5, "USDA SR28 11519", "同類成分估算", "Taro, cooked, without salt · 每 100 g 總碳水 34.6 g − 纖維 5.1 g", "原試驗的 62 克對應 50 克醣，乾濕基準存疑，改採一般熟芋頭。", "U", false],
+["顆", 150, "去皮熟重", 1, 21.64502165, "2021 附表 1 #1839", "試驗份量回推", "231 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 150, "去皮熟重", 1, 20.03205128, "2021 附表 1 #1808", "試驗份量回推", "249.6 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["杯", 210, "調製後，含乳的類似配方", 0.5, 16.07, "USDA SR28 11657", "同類成分估算", "Potatoes, mashed, home-prepared, whole milk added · 每 100 g 總碳水 17.57 g − 纖維 1.5 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["根", 103, "中型玉米，僅計熟玉米粒", 1, 18.58, "USDA SR28 11168", "同類成分估算", "Corn, sweet, yellow, cooked, boiled, drained, without salt · 每 100 g 總碳水 20.98 g − 纖維 2.4 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["份", 100, "去皮熟重", 1, 7.10025561, "2021 附表 1 #1799", "試驗份量回推", "352.1 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["份", 100, "去皮熟重", 1, 3.8, "USDA SR28 11423", "同類成分估算", "Pumpkin, cooked, boiled, drained, without salt · 每 100 g 總碳水 4.9 g − 纖維 1.1 g", "原表試驗換算偏高，改採一般水煮南瓜。不同品種差異大。", "U", false],
+["杯", 156, "煮熟切片", 0.5, 6.10053685, "2021 附表 1 #1804", "試驗份量回推", "409.8 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["杯", 160, "煮熟瀝乾", 0.5, 9.76, "USDA SR28 11313", "同類成分估算", "Peas, green, frozen, cooked, boiled, drained, without salt · 每 100 g 總碳水 14.26 g − 纖維 4.5 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 8.92857143, "2021 附表 1 #1131", "試驗份量回推", "280 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 8.92857143, "2021 附表 1 #1132", "試驗份量回推", "280 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 9.12408759, "2021 附表 1 #1153", "試驗份量回推", "274 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 9.12408759, "2021 附表 1 #1154", "試驗份量回推", "274 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 11.6, "台灣成分表 D2100403", "同類成分估算", "金煌芒果 · 每 100 g 總碳水 13 g − 纖維 1.4 g", "用類似食物代估，無法直接採用原試驗重量。", "T", false],
+["小碗", 150, "西瓜塊，去皮", 1, 10.46025105, "2021 附表 1 #1147", "試驗份量回推", "239 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小碗", 150, "西瓜塊，去皮", 1, 10.72961373, "2021 附表 1 #1148", "試驗份量回推", "233 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["顆", 10, "去皮去核", 5, 16.2022035, "2021 附表 1 #1138", "試驗份量回推", "308.6 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 100, "去皮可食重", 1, 17.6056338, "2021 附表 1 #1140", "試驗份量回推", "142 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["顆", 130, "去皮去籽", 1, 12.300123, "2021 附表 1 #1150", "試驗份量回推", "406.5 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 5, "葡萄可食重", 10, 17.9018976, "2021 附表 1 #1133", "試驗份量回推", "279.3 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 5, "葡萄可食重", 10, 15.00150015, "2021 附表 1 #1134", "試驗份量回推", "333.3 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 5, "葡萄可食重", 10, 15.1194436, "2021 附表 1 #1135", "試驗份量回推", "330.7 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["湯匙", 10, "平匙裝果乾", 1, 72.46376812, "2021 附表 1 #1170", "試驗份量回推", "69 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["湯匙", 10, "平匙裝果乾", 1, 77.16049383, "2021 附表 1 #1171", "試驗份量回推", "64.8 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["湯匙", 10, "平匙裝果乾", 1, 62.57822278, "2021 附表 1 #1173", "試驗份量回推", "79.9 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 150, "去蒂可食重", 1, 16.02564103, "2021 附表 1 #1163", "試驗份量回推", "156 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小碟", 100, "去皮去籽，不加糖、不濾渣", 1, 9.20810313, "2021 附表 1 #1164", "試驗份量回推", "543 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["杯", 148, "鮮果", 0.5, 8.79971841, "2021 附表 1 #1092", "試驗份量回推", "568.2 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 142, "去核", 1, 7.69941484, "2021 附表 1 #1149", "試驗份量回推", "324.7 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["顆", 177, "去核", 1, 9.60061444, "2021 附表 1 #1160", "試驗份量回推", "260.4 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["顆", 177, "去核", 1, 9.60061444, "2021 附表 1 #1161", "試驗份量回推", "260.4 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["顆", 9.5, "去核", 1, 73.31378299, "2021 附表 1 #1168", "試驗份量回推", "68.2 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 150, "小蘋果，去核可食重", 1, 11.60092807, "2021 附表 1 #1078", "試驗份量回推", "431 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["根", 118, "中型香蕉，去皮", 1, 20.0, "2021 附表 1 #1088", "試驗份量回推", "250 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["根", 118, "中型香蕉，去皮", 1, 20.0, "2021 附表 1 #1091", "試驗份量回推", "250 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["顆", 35, "去核", 2, 15.39882969, "2021 附表 1 #1083", "試驗份量回推", "324.7 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["小份", 80, "熟豆，無額外糖水；罐頭依品名瀝乾", 1, 11.55, "USDA SR28 16081", "同類成分估算", "Mung beans, mature seeds, cooked, boiled, without salt · 每 100 g 總碳水 19.15 g − 纖維 7.6 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["小份", 80, "熟豆，無額外糖水；罐頭依品名瀝乾", 1, 18.99696049, "2021 附表 1 #1284", "試驗份量回推", "131.6 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小份", 80, "熟豆，無額外糖水；罐頭依品名瀝乾", 1, 15.09661836, "2021 附表 1 #1290", "試驗份量回推", "165.6 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["小份", 80, "熟豆，無額外糖水；罐頭依品名瀝乾", 1, 13.09929264, "2021 附表 1 #1282", "試驗份量回推", "381.7 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["瓶", 100, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 15.8, "台灣成分表 L0308101", "同類總醣粗估", "脫脂稀釋發酵乳 · 每 100 g 總碳水 15.8 g，纖維未列", "同類發酵乳的總醣，纖維未列。非該品牌標示，請以瓶身為準。", "T", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 4.55788514, "2021 附表 1 #937", "試驗份量回推", "548.5 g 試驗食物含 25 g 可利用醣", "", "P", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 5.83839327, "2021 附表 1 #942", "試驗份量回推", "428.2 g 試驗食物含 25 g 可利用醣", "", "P", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 5.79979121, "2021 附表 1 #945", "試驗份量回推", "862.1 g 試驗食物含 50 g 可利用醣", "", "P", true],
+["小杯", 100, "包裝淨重", 1, 7.89889415, "2021 附表 1 #990", "試驗份量回推", "316.5 g 試驗食物含 25 g 可利用醣", "", "P", false],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 6.9, "台灣成分表 H1150101", "同類成分估算", "豆漿 · 每 100 g 總碳水 9 g − 纖維 2.1 g", "加糖豆漿含糖量差異大，優先用包裝標示。", "T", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 7.40082889, "2021 附表 1 #1064", "試驗份量回推", "337.8 g 試驗食物含 25 g 可利用醣", "", "P", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 8.50051003, "2021 附表 1 #1198", "試驗份量回推", "588.2 g 試驗食物含 50 g 可利用醣", "", "P", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 11.29943503, "2021 附表 1 #1181", "試驗份量回推", "442.5 g 試驗食物含 50 g 可利用醣", "", "P", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 7.29927007, "2021 附表 1 #1190", "試驗份量回推", "342.5 g 試驗食物含 25 g 可利用醣", "", "P", true],
+["杯", 240, "飲品，暫以 1 mL ≈ 1 g 估算", 1, 11.11111111, "2021 附表 1 #77", "試驗份量回推", "450 g 試驗食物含 50 g 可利用醣", "", "P", true],
+["小包", 20, "依包裝淨重確認", 1, 82.64, "USDA SR28 25071", "同類成分估算", "Rice crackers · 每 100 g 總碳水 82.64 g − 纖維 0 g", "用類似食物代估，無法直接採用原試驗重量。", "U", false],
+["個", 50, "小型含餡包", 1, 47.16981132, "2021 附表 1 #1989", "試驗份量回推", "106 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["杯", 152, "冰淇淋", 0.5, 29.16, "USDA SR28 19088", "同類成分估算", "Ice creams, vanilla, light · 每 100 g 總碳水 29.46 g − 纖維 0.3 g", "以同類低脂香草冰淇淋近似，配方有差異。", "U", false],
+["湯匙", 20, "煉乳重量", 1, 55.43237251, "2021 附表 1 #936", "試驗份量回推", "90.2 g 試驗食物含 50 g 可利用醣", "", "P", false],
+["片", 18, "較大片", 1, 60.82725061, "2021 附表 1 #803", "試驗份量回推", "82.2 g 試驗食物含 50 g 可利用醣", "", "P", false]],refs={"T": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "U": "https://github.com/maxsu/USDA-SR28/tree/e9cf1bca802131e6a16f0e3cd35b6361b9026b69", "P": "https://toitumisterapeudid.ee/wp-content/uploads/2026/01/SupplementalTable1.pdf", "D32004": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "D3600101": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "O0100401": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "D08001": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "Q1000101": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "Q1000201": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "J1093": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01093_10", "D2100403": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "D11002": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "O0101301": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "L01021": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "A1000101": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "J1128": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01128_7", "J1039": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01039_7", "A0351101": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "L0308101": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv", "H1150101": "https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv"};
+const sides=['A','B'],cache={},state={},modes=['生活份量','食物重量','營養標示','專業模式'];
+const fmt=(x,n=2)=>Number(x.toFixed(n)),unitOf=i=>foods[i][10]?'mL':'g';
+const by=(s,name)=>$(name+s);
+function fresh(i,amount=foods[i][3]){
+ const f=foods[i];return {i,mode:0,portion:amount,weight:fmt(amount*f[1],4),carb:'',fiber:'',servings:1,direct:'',net:false,measure:unitOf(i)}
+}
+function valid(v,max,zero=false){return v!==''&&Number.isFinite(+v)&&+v<=max&&(zero?+v>=0:+v>0)}
+function calc(p){
+ const [u,g,n,d,density]=foods[p.i],unit=unitOf(p.i);
+ let c,desc,warning='';
+ if(p.mode===0||p.mode===1){
+  const mass=p.mode===0?p.portion*g:+p.weight;
+  if(p.mode===0?!valid(p.portion,100):!valid(p.weight,10000))return {error:p.mode===0?'請填大於 0、最多 100 的份量。':'請填大於 0、最多 10000 的重量或容量。'};
+  c=mass*density/100;
+  desc=(p.mode===0?p.portion+u+' ≈ ':'')+fmt(mass)+' '+(p.mode===1?p.measure:unit);
+  if(c>1000)return {error:'合計超過 1000 克醣，請確認數量。'};if(foods[p.i][10]&&(p.mode===0||p.measure==='mL'))warning='飲品以 1 mL 約 1 g 粗估，標示優先。';
+  if(foods[p.i][6].includes('總醣'))warning+=' 此筆用同類產品總醣，請核對瓶身。';
+ }else if(p.mode===2){
+  if(!valid(p.carb,1000,true)||!valid(p.servings,100))return {error:'請填每份碳水（0–1000 g）及實際吃的份數（大於 0 至 100）。'};
+  if(!p.net&&p.fiber!==''&&!valid(p.fiber,+p.carb,true))return {error:'纖維不可為負數或超過總碳水。'};
+  c=(+p.carb-(p.net?0:+p.fiber))*p.servings;if(c>1000)return {error:"合計超過 1000 克醣，請確認單位和份數。"};
+  desc=(p.net?'已扣纖維 ':p.fiber===''?'總碳水 ':'('+p.carb+' − '+p.fiber+') ')+(p.net||p.fiber===''?p.carb+' g':'g')+' × '+p.servings+' 份';
+  if(!p.net&&p.fiber==='')warning='纖維未填，以總碳水粗估，可能偏高。';
+ }else{
+  if(!valid(p.direct,1000,true))return {error:'請填入 0–1000 克的可利用醣。'};
+  c=+p.direct;desc='直接輸入 '+c+' g';
+ }
+ return {c,desc,warning,v:Math.round(Number((data[p.i][1]*c/100).toFixed(10)))}
+}
+function input(s,name,title,unit,max,min=0){
+ return '<label class="field">'+title+'<span><input aria-label="'+s+' '+title+'" id="'+name+s+'" type="number" inputmode="decimal" min="'+min+'" max="'+max+'" step="any" value="'+state[s][name]+'" oninput="changeValue(\''+s+'\',\''+name+'\',this)">'+unit+'</span></label>'
+}
+function changeValue(s,k,el){state[s][k]=el.validity.badInput?'invalid':el.value;draw()}
+function changeMode(s,m){
+ const p=state[s],v=calc(p);
+ if(p.mode===m)return;
+ if(m===1&&p.mode===0&&!v.error){p.weight=fmt(p.portion*foods[p.i][1],4);p.measure=unitOf(p.i)}
+ if(m===0&&p.mode===1&&!v.error)p.portion=fmt(p.weight/foods[p.i][1],8);
+ if(m===3)p.direct=v.error?'':fmt(v.c,8);
+ p.mode=m;build(s);draw();
+}
+function setAmount(s,x){const p=state[s],k=['portion','weight','servings','direct'][p.mode];p[k]=x;by(s,k).value=x;draw()}
+function buttons(s,values,unit){return '<div class="picks">'+values.map(x=>'<button onclick="setAmount(\''+s+'\','+x+')">'+({0.25:'¼',0.5:'½',0.75:'¾',1.5:'1½'}[x]||x)+' '+unit+'</button>').join('')+'</div>'}
+function build(s){
+ const p=state[s],i=p.i,[u,g,n,d,density,src,kind,formula,warn,key,liquid]=foods[i],unit=unitOf(i),[name,gi]=data[i];
+ by(s,'f').value=i;by(s,'name').textContent=name;by(s,'pic').innerHTML=cache[i]??=art(i);
+ by(s,'g').textContent=gi+' · '+level(gi)+' GI';
+ by(s,'modes').innerHTML=modes.map((m,j)=>'<button aria-pressed="'+(p.mode===j)+'" onclick="changeMode(\''+s+'\','+j+')">'+m+'</button>').join('');
+ let html='';
+ if(p.mode===0){
+  const nums=d===10?[5,10,15,20]:d===5?[1,3,5,10]:d===2?[1,2,3,4]:['片','個','包','小包','瓶','湯匙','束'].includes(u)?[.5,1,1.5,2]:[.25,.5,.75,1];
+  html='<b>1 '+u+' ≈ '+g+' '+unit+'</b> · '+n+buttons(s,nums,u)+input(s,'portion','吃了多少',u,100)
+ }else if(p.mode===1){
+  html='<b>'+n+'</b>'+(liquid?'<select aria-label="'+s+' 計量單位" onchange="state[\''+s+'\'].measure=this.value;build(\''+s+'\');draw()"><option '+(p.measure==='mL'?'selected':'')+'>mL</option><option '+(p.measure==='g'?'selected':'')+'>g</option></select>':'')+input(s,'weight','實際食用量',p.measure,10000)+buttons(s,liquid?[100,200,240,350]:[50,100,150,200],p.measure)
+ }else if(p.mode===2){
+  html='<p>看「碳水化合物」，不要只看「糖」。</p><label class="check"><input type="checkbox" '+(p.net?'checked':'')+' onchange="state[\''+s+'\'].net=this.checked;build(\''+s+'\');draw()"> 標示已扣纖維</label>'+input(s,'carb',p.net?'每份可利用醣':'每份總碳水','g',1000)+(p.net?'':input(s,'fiber','每份纖維（可空白）','g',1000))+input(s,'servings','吃了幾份','份',100)+'<small>每 100 g 標示，吃 150 g 就填 1.5 份。含糖醇等特殊配方請詢問營養師。GI 仍沿用所選食物。</small>'
+ }else html='<p>已知可利用醣才用此模式。</p>'+input(s,'direct','可利用醣','g',1000)+buttons(s,[15,30,45,60],'g');
+ by(s,'fields').innerHTML=html;
+ by(s,'basis').innerHTML='<summary>查來源與換算依據</summary><a target="_blank" rel="noopener" href="'+link(i)+'">GI · '+source(i)+'</a><p>生活份量與重量模式採用 <a target="_blank" rel="noopener" href="'+refs[key]+'">'+src+'</a>。'+formula+'。每 100 g 約含 '+fmt(density)+' g 醣。'+warn+'</p><p>生活單位為指定重量的示例，請依實物調整。標示和專業模式不套用上述密度。</p>';
+}
+function draw(j=-1){
+ [...$('presets').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===j));
+ let vs=sides.map(s=>{
+ const p=state[s],f=foods[p.i],r=calc(p);
+ by(s,'v').textContent=r.error?'—':r.v;
+ by(s,'l').textContent=r.error?'待填資料':grade(r.v)+' GL';
+ by(s,'desc').textContent=r.error||r.desc;
+ by(s,'carbs').textContent=r.error?'暫停試算':'約 '+(r.c>0&&r.c<.01?'<0.01':fmt(r.c))+' 克醣';
+ by(s,'math').textContent=r.error?'':'GI '+data[p.i][1]+' × '+fmt(r.c,4)+' ÷ 100 ≈ '+r.v;
+ by(s,'note').textContent=r.error?'':(p.mode<2?f[6]+'。':'')+r.warning;
+ by(s,'printMode').textContent=modes[p.mode];
+ return r});
+ const [a,b]=vs;$('same').disabled=!!a.error||a.c>1000;
+ if(a.error||b.error){$('answer').textContent='請先確認 '+sides.filter((s,i)=>vs[i].error).join('、')+' 的輸入';$('why').textContent='兩側都填妥後會自動比較。';$('bars').innerHTML='';return}
+ $('answer').textContent=a.v===b.v?'兩份 GL 取整後相同':(a.v>b.v?'A':'B')+' 的 GL 較高，約差 '+Math.abs(a.v-b.v);
+ $('why').textContent=Math.abs(a.c-b.c)<.00001?'醣量相同時，可比較 GI 的影響。':state.A.i===state.B.i?'同一食物吃得越多，GL 越高。':'份量也會影響 GL。試試「同醣量」比較。';
+ $('bars').innerHTML=vs.map(({v},k)=>'<div class="bar">'+sides[k]+'<i><em style="width:'+100*v/Math.max(a.v,b.v,20)+'%"></em></i>'+v+'</div>').join('')
+}
+function selectFood(s,i){state[s]=fresh(i);build(s);draw()}
+function equalize(){const a=calc(state.A);if(a.error||a.c>1000)return;state.B.mode=3;state.B.direct=fmt(a.c,8);build('B');draw()}
+function preset(j){
+ const [,i,c,k,d]=cases[j];
+ state.A=fresh(i);state.B=fresh(k);
+ if(j===0){state.A.portion=.5;state.B.portion=1}
+ else if(j===3){state.A.portion=.5;state.B.portion=1}
+ else {state.A.mode=state.B.mode=3;state.A.direct=c;state.B.direct=d}
+ sides.forEach(build);draw(j)
+}
+$('presets').innerHTML=cases.map((c,j)=>'<button onclick="preset('+j+')">'+c[0]+'</button>').join('');
 for(let s of sides){
-$('cards').insertAdjacentHTML('beforeend',`<article><div class="row"><b>${s}</b><select id="f${s}" aria-label="${s} 食物" onchange="manual()">${data.map(([n],j)=>'<option value="'+j+'">'+n+(j<24?' · 平均':' · #'+data[j][3])+'</option>').join('')}</select></div><div class="foodname" id="name${s}"></div><div class="visual"><div id="pic${s}" style="display:contents"></div><div class="metric">升糖負荷 GL<strong id="v${s}"></strong><span id="l${s}"></span></div></div><div class="gi row"><span>升糖指數 GI</span><b id="g${s}"></b></div><div class="row qty"><label for="c${s}">可利用醣量</label><div><input id="c${s}" type="number" min="1" max="120" step="1" oninput="edit('${s}')" onchange="fix('${s}')"> 克</div></div><input type="range" min="1" max="120" id="r${s}" aria-label="${s} 可利用醣克數" oninput="amount('${s}',this.value)"><div class="steps" id="st${s}"></div><p class="math" id="m${s}"></p><a class="src" target="_blank" rel="noopener" id="src${s}"></a></article>`)}
-function set(s,i,c){$('f'+s).value=i;$('c'+s).value=c}
-function preset(j){let [,i,c,k,d]=cases[j];set('A',i,c);set('B',k,d);render(j)}
-function manual(){render(-1)}
-function edit(s){if($('c'+s).validity.valid&&$('c'+s).value)manual();else $('answer').textContent='請輸入 1 至 120 的整數，結果暫停更新'}
-function fix(s){amount(s,Math.max(1,Math.min(120,Math.round(+$('c'+s).value)||1)))}
-function amount(s,c){$('c'+s).value=c;manual()}
-function equalize(){amount('B',$('cA').value)}
-function render(j){
-[...$('presets').children].forEach((b,k)=>b.setAttribute('aria-pressed',k===j));
-let vals=sides.map(s=>{let i=+$('f'+s).value,c=+$('c'+s).value,[n,g]=data[i],v=gl(g,c);
-$('name'+s).textContent=n;$('src'+s).textContent=source(i);$('src'+s).href=link(i);$('r'+s).value=c;$('v'+s).textContent=v;$('g'+s).textContent=g+'・'+level(g)+' GI';$('l'+s).textContent=grade(v)+' GL'+(i<2?' · 約 '+ +(c/60).toFixed(2)+' 碗':'');
-if($('pic'+s).dataset.i!=i){$('pic'+s).innerHTML=cache[i]??=art(i);$('pic'+s).dataset.i=i;
-$('st'+s).innerHTML=[15,30,45,60].map((a,k)=>'<button onclick="amount(\''+s+'\','+a+')">'+(i<2?['¼ 碗','½ 碗','¾ 碗','1 碗'][k]:a+' 克')+'</button>').join('')}
-$('m'+s).textContent=g+' × '+c+' ÷ 100 ≈ '+v;return v});
-let [a,b]=vals;$('answer').textContent=a===b?'兩份的 GL 取整後相同':(a>b?'A':'B')+' 的 GL 較高，約差 '+Math.abs(a-b);
-$('why').textContent=$('cA').value===$('cB').value?'醣量相同時，GI 越高，估算的 GL 越高。':$('fA').value===$('fB').value?'同一食物的 GI 不變，份量會改變 GL。':'醣量不同時，GI 較低的食物也可能有較高的 GL。';
-$('bars').innerHTML=vals.map((v,k)=>'<div class="bar">'+sides[k]+'<i><em style="width:'+100*v/Math.max(a,b,20)+'%"></em></i>'+v+'</div>').join('')}
+ $('cards').insertAdjacentHTML('beforeend',`<article id="card${s}"><div class="row"><b>${s}</b><select id="f${s}" aria-label="${s} 食物" onchange="selectFood('${s}',+this.value)">${groups.map(gr=>'<optgroup label="'+gr+'">'+data.map(([n,,cat,id],j)=>cat===gr?'<option value="'+j+'">'+n+(id?' · #'+id:' · 平均')+'</option>':'').join('')+'</optgroup>').join('')}</select></div>
+ <div class="foodname" id="name${s}"></div><div class="modes" role="group" aria-label="${s} 輸入方式" id="modes${s}"></div><div id="printMode${s}" class="printmode"></div>
+ <div class="fields" id="fields${s}"></div>
+ <div class="visual"><div id="pic${s}" style="display:contents"></div><div class="metric">升糖負荷 GL<strong id="v${s}"></strong><span id="l${s}"></span></div></div>
+ <div class="calc"><b id="desc${s}"></b><strong id="carbs${s}"></strong><span id="g${s}"></span><small id="math${s}"></small><small id="note${s}"></small></div><details id="basis${s}"></details><a class="quicklink" href="${s==='A'?'#cardB':'#compare'}">${s==='A'?'調整 B 的份量 ↓':'看比較結果 ↓'}</a></article>`)
+}
 groups.forEach(g=>$('cat').add(new Option(g,g)));
 for(const k of ['cat','year'])$(k).onchange=table;
 $('clear').onclick=()=>{for(const k of ['cat','year','query','filter'])$(k).value='';dir=0;$('sort').textContent='GI 由低到高';table()};
 let dir=0;function table(){let rows=data.map(([n,g],i)=>({n,g,i})).filter(o=>(!$('cat').value||data[o.i][2]===$('cat').value)&&({avg:o.i<24,sample:o.i>=24,tw:data[o.i][4]==='台灣','':true})[$('year').value]&&(o.n+data[o.i][4]+'#'+(data[o.i][3]||'')).toLowerCase().includes($('query').value.trim().toLowerCase().replaceAll('臺','台').replaceAll('番石榴','芭樂').replaceAll('甘藷','地瓜').replaceAll('番薯','地瓜').replaceAll('土豆','馬鈴薯').replaceAll('吐司','麵包').replaceAll('玉米片','玉米早餐脆片'))&&(!$('filter').value||level(o.g)===$('filter').value)).sort((a,b)=>dir*(a.g-b.g));
-$('count').textContent=rows.length+' / '+data.length+' 筆';$('list').innerHTML=rows.map(({n,g,i})=>'<tr><td>'+n+'<a class="ref" target="_blank" rel="noopener" href="'+link(i)+'">'+source(i)+'</a></td><td>'+g+' '+level(g)+'<small class="ref">±'+data[i][5].split('±')[1]+'</small>'+'</td><td>'+gl(g,15)+'</td><td>'+sides.map(s=>'<button aria-label="'+n+' 帶入 '+s+'" onclick="choose(\''+s+'\','+i+')">'+s+'</button>').join('')+'</td></tr>').join('')||'<tr><td colspan="4">查無符合項目，請更換關鍵字或分級。</td></tr>'}
-function choose(s,i){set(s,i,15);manual();$('presets').scrollIntoView()}
+$('count').textContent=rows.length+' / '+data.length+' 筆';$('list').innerHTML=rows.map(({n,g,i})=>'<tr><td>'+n+'<small class="ref">1 '+foods[i][0]+'（'+foods[i][1]+' '+unitOf(i)+'）約 '+fmt(foods[i][1]*foods[i][4]/100,1)+' g 醣</small><a class="ref" target="_blank" rel="noopener" href="'+link(i)+'">'+source(i)+'</a></td><td>'+g+' '+level(g)+'<small class="ref">±'+data[i][5].split('±')[1]+'</small>'+'</td><td>'+gl(g,15)+'</td><td>'+sides.map(s=>'<button aria-label="'+n+' 帶入 '+s+'" onclick="choose(\''+s+'\','+i+')">'+s+'</button>').join('')+'</td></tr>').join('')||'<tr><td colspan="4">查無符合項目，請更換關鍵字或分級。</td></tr>'}
+function choose(s,i){selectFood(s,i);by(s,'card').scrollIntoView()}
 $('query').oninput=$('filter').onchange=table;$('sort').onclick=()=>{dir=dir===1?-1:1;$('sort').textContent=dir===1?'GI 由高到低':'GI 由低到高';table()};
 let closedItems;onbeforeprint=()=>{closedItems=[...document.querySelectorAll('details:not([open])')];closedItems.forEach(e=>e.open=true)};onafterprint=()=>closedItems.forEach(e=>e.open=false);preset(0);table()
 </script></html>

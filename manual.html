@@ -13,48 +13,62 @@ table{width:100%;border-collapse:collapse;font-size:16px;margin:18px 0}th,td{pad
 @media(max-width:800px){main{display:block;padding:16px 0}nav{position:static;display:grid;grid-template-columns:1fr 1fr;gap:0 12px;margin-bottom:24px}nav b{grid-column:1/-1}nav a{font-size:14px}span{margin-right:6px}body{font-size:16px}header a,button{font-size:14px}button{padding:8px}td,th{padding:8px 4px;font-size:14px}table{table-layout:fixed}#examples table,#examples tbody,#examples td{display:block}#examples thead{display:none}#examples tr{display:block;margin-bottom:12px;border:1px solid #cddbcf}#examples td{padding:6px 10px}#examples td:first-child{background:#205543;color:white;font-weight:bold}#examples td:nth-child(2):before{content:'A　GI → GL　'}#examples td:nth-child(3):before{content:'B　GI → GL　'}#examples td:last-child:before{content:'附表編號　'}}
 @media print{@page{margin:15mm}body{background:white;font-size:11pt;color:black}main{display:block;padding:0}article,main{width:100%}header,nav,.action,footer{display:none}section{padding:0;margin:18px 0;border:none}h1{font-size:22pt}h2{font-size:16pt;break-after:avoid}tr,li,blockquote,pre{break-inside:avoid}td,th,#references li{font-size:10pt}th,#examples td:first-child{background:#eee;color:black}#references a:after{content:' (' attr(href) ')';font-size:8pt}a{color:inherit}}
 </style></head><body id="top"><header><a href="index.html">← 返回食物升糖比較室</a><button onclick="window.print()">列印手冊</button></header>
-<main><nav aria-label="操作手冊目錄"><b>手冊目錄</b><a href="#start"><span>01</span>白飯與糙米試算</a><a href="#search"><span>02</span>食物查詢與列印</a><a href="#read"><span>03</span>GI 與 GL 判讀</a><a href="#examples"><span>04</span>衛教示範</a><a href="#limits"><span>05</span>資料與限制</a><a href="#references"><span>06</span>參考文獻</a></nav><article><small>GI × GL　／　食物升糖比較室</small><h1>操作手冊</h1>
-<p>這個繁體中文工具供病人、家屬與衛教人員比較兩份食物的升糖指數（GI）與升糖負荷（GL）。可從 <strong>115 筆資料</strong>中選擇食物，調整可利用醣量，觀察份量、品種與烹調方式對估算結果的影響。</p>
+<main><nav aria-label="操作手冊目錄"><b>手冊目錄</b><a href="#start"><span>01</span>四種輸入模式</a><a href="#search"><span>02</span>食物查詢與列印</a><a href="#read"><span>03</span>GI 與 GL 判讀</a><a href="#examples"><span>04</span>衛教示範</a><a href="#limits"><span>05</span>資料與限制</a><a href="#references"><span>06</span>參考文獻</a></nav><article><small>GI × GL　／　食物升糖比較室</small><h1>操作手冊</h1>
+<p>只要知道吃了半碗飯、一根香蕉或幾片麵包，就能先用「生活份量」估算。A、B 可以各用不同方式輸入。結果會列出食物份量、可利用醣量、升糖指數（GI）與升糖負荷（GL）。</p>
 <blockquote>
-<p><strong>輸入的是這份食物含有多少克可利用醣。</strong> 例如，吃了 100 克白飯，不能直接在欄位填 100。可利用醣包括可消化的澱粉與糖，只看營養標示中的「糖」也會漏算澱粉。</p>
+<p><strong>先看單位，再填數字。</strong> 100 克白飯是食物重量，請在「食物重量」填 100。若把 100 填進「專業模式」，系統就會當成吃下 100 克可利用醣。</p>
 </blockquote>
-<section id="start"><h2><span>01</span>第一次使用，先比較白飯與糙米飯</h2>
+<section id="start"><h2><span>01</span>第一次使用，從生活份量開始</h2>
 <ol type="1">
-<li>開啟網頁，選「白飯與糙米」。A 為約半碗白飯，B 為約一碗糙米飯。</li>
-<li>先看兩張卡片的 GI，再看大字顯示的 GL 和下方長條圖。此時 B 的 GI 較低，GL 卻較高。</li>
-<li>按「同醣量」，系統會把 <strong>B 的醣量改成與 A 相同</strong>，保留原來的食物。此時比較的是相同醣量下的差異。</li>
-<li>用滑桿、快捷鍵或數字欄調整任一側的醣量，可輸入 1 至 120 克的整數。再按一次「白飯與糙米」即可恢復這組預設值。</li>
+<li>從 A、B 的選單挑食物。初次開啟預設為 A 半碗白飯、B 一碗糙米飯。換食物時，該側會重新載入生活份量範例。</li>
+<li>看清楚「1 碗 ≈ 200 g」等提示。點 ½、1 等快捷鍵，或在「吃了多少」填入小數，例如 0.75。數字是示例，碗大小或食物大小不同，可以改用秤重。</li>
+<li>看卡片的「約幾克醣」及 GL。點「查來源與換算依據」核對品名、重量狀態、資料來源及換算方式。</li>
+<li>點「同醣量」可將 A 的可利用醣克數帶入 B 的專業模式，B 的食物種類不變。按「重設比較」回到米飯示例。</li>
 </ol>
+<h3 id="四種模式怎麼選">四種模式怎麼選？</h3>
+<ul>
+<li><strong>生活份量（預設）</strong>　按碗、杯、片、顆、根等生活單位估算。例如果肉重約 118 克的中型香蕉，半根約 59 克，以北蕉平均組成估得約 12.1 克可利用醣。大小不一時，請以去皮後重量為準。</li>
+<li><strong>食物重量</strong>　填入實際吃下的可食部克數。飯、熟麵與粥用熟重，乾薏仁及乾小麥麵用烹煮前乾重。飲品可選 g 或 mL，容量以 1 mL 約 1 g 粗估。若有包裝標示，以實際標示為優先。</li>
+<li><strong>營養標示</strong>　從包裝上同一欄抄下每份總碳水、每份膳食纖維及吃了幾份。每份碳水 30 克、纖維 4 克，吃兩份即為（30 − 4）× 2 ＝ 52 克。標示以每 100 克為基準時，吃 150 克請填 1.5 份。若纖維未列，留白會以總碳水粗估。只有明確標示為已扣纖維的可利用醣時，才勾選「標示已扣纖維」。糖屬於碳水的一部分，切勿另加、另減或只抄「糖」。含糖醇或特殊配方請和營養師核對。<sup><a href="#ref7" aria-label="文獻 7">[7]</a></sup></li>
+<li><strong>專業模式</strong>　直接輸入已知的可利用醣克數，可填小數，也可快速選擇 15、30、45 或 60 克。這裡不用再扣纖維。若以主食代換量教學，可直接指定 30 克與 60 克比較。</li>
+</ul>
+<p><strong>切換時請注意</strong>　生活份量與重量互切時會換算數量。切換至專業模式時會帶入目前有效的醣量。營養標示初次使用時請自行填寫。從標示或專業模式回到生活份量或重量時，請核對該模式保留的數值。改用標示只更換醣量，GI 仍取自所選食物，請挑最接近實物的品項。</p>
+<h3 id="為什麼和代換表不同">為什麼和代換表不同？</h3>
+<p>台灣衛教常用 ¼ 碗飯約 15 克醣來做主食代換 <sup><a href="#ref6" aria-label="文獻 6">[6]</a></sup>。本頁把一碗熟飯設為 200 克 <sup><a href="#ref8" aria-label="文獻 8">[8]</a></sup>，再以 USDA SR28 中粒熟飯的總碳水減纖維估算 <sup><a href="#ref9" aria-label="文獻 9">[9]</a></sup>。米種和煮飯水量會改變結果。下表為預設示例，不代表所有台灣米飯，也不是個人建議攝取量。</p>
 <table>
 <thead>
 <tr class="header">
-<th>操作</th>
+<th>比較情境</th>
 <th>A 白飯（GI 73）</th>
 <th>B 糙米飯（GI 68）</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>預設份量</td>
-<td>30 克醣，GL 約 22</td>
-<td>60 克醣，GL 約 41</td>
+<td>生活份量</td>
+<td>½ 碗，100 克飯</td>
+<td>1 碗，200 克飯</td>
 </tr>
 <tr class="even">
+<td>可利用醣及 GL</td>
+<td>28.29 克，GL 約 21</td>
+<td>43.42 克，GL 約 30</td>
+</tr>
+<tr class="odd">
 <td>按「同醣量」後</td>
-<td>30 克醣，GL 約 22</td>
-<td>30 克醣，GL 約 20</td>
+<td>28.29 克，GL 約 21</td>
+<td>28.29 克，GL 約 19</td>
 </tr>
 </tbody>
 </table>
-<p>以上使用 2008 年國際表的平均 GI <sup><a href="#ref1" aria-label="文獻 1">[1]</a></sup>。白飯與糙米飯的平均值選項採台灣主食代換法，約 ¼ 碗飯含 15 克醣 <sup><a href="#ref6" aria-label="文獻 6">[6]</a></sup>。這是衛教估算，實際碗量、含水量與纖維含量都會影響換算。其他選項請依實際食用量換算可利用醣。</p>
 <a class="action" href="index.html">開啟比較室試算 →</a></section><section id="search"><h2><span>02</span>查詢食物與列印</h2>
 <ul>
-<li><strong>搜尋</strong>　到「115 筆食物」，輸入食物名稱、研究地區或編號，例如「芭樂」、「台灣」或「#1885」。可同時篩選食物類別、資料來源與 GI 分級。</li>
-<li><strong>選取</strong>　按查詢結果右側的 A 或 B，該側會帶入食物並重設為 <strong>15 克醣</strong>。若直接在上方下拉選單改選食物，則保留該側原有醣量。比較前請確認兩側份量。</li>
+<li><strong>搜尋</strong>　到「115 筆食物」，輸入食物名稱、食品生產地或編號，例如「芭樂」、「台灣」或「#1885」。可同時篩選食物類別、資料來源與 GI 分級。</li>
+<li><strong>選取</strong>　按查詢結果右側的 A 或 B，該側會回到生活份量，並載入該食物的示例數量。查詢表品名下方列出一個生活單位的醣量，旁邊的 GL 欄則統一按 15 克醣計算。比較前請確認兩側份量。</li>
 <li><strong>排序與還原</strong>　按「GI 由低到高」切換排序方向。「清除篩選」會還原完整清單，保留上方比較結果。</li>
 <li><strong>查原始資料</strong>　點選食物下方的來源連結。2008 年資料見表 1，2021 年資料可在附表 1 的 PDF 中搜尋編號數字，再核對英文品名及製備方式。</li>
 <li><strong>列印或存成 PDF</strong>　先篩選想保留的食物，再按比較室頁首「列印」。列印時會展開查證與參考資料。若瀏覽器支援，可選「另存為 PDF」。</li>
-<li><strong>離線使用</strong>　下載 <a href="index.html" download="index.html">index.html</a> 並以支援 JavaScript 的瀏覽器開啟。查詢與計算可離線執行，開啟外部文獻需要網路。</li>
+<li><strong>離線使用</strong>　下載 <a href="index.html" download="index.html">index.html</a> 並以支援 JavaScript 的瀏覽器開啟。查詢與計算可離線執行，外部文獻需要網路。若要離線查看手冊和核對表，請將 manual.html 與 carbs.csv 一併存入同一資料夾。</li>
 </ul>
 <a class="action" href="index.html#foods">前往食物查詢 →</a></section><section id="read"><h2><span>03</span>GI 和 GL 怎麼讀？</h2>
 <p><strong>GI（升糖指數）</strong> 比較攝取等量可利用醣後，食物與參照葡萄糖所產生的兩小時血糖增量曲線下面積，以葡萄糖為 100。GI 無法單獨說明血糖多久達到高峰。<sup><a href="#ref2" aria-label="文獻 2">[2]</a>, <a href="#ref5" aria-label="文獻 5">[5]</a></sup></p>
@@ -126,9 +140,14 @@ table{width:100%;border-collapse:collapse;font-size:16px;margin:18px 0}th,td{pad
 </table>
 <p>同一名稱下可能有不同品種、成熟度或製程。例如上述兩份地瓜除了烹調方式不同，還有去皮與帶皮的差別。示範值僅適用於相應的研究樣本。</p>
 </section><section id="limits"><h2><span>05</span>資料範圍與使用限制</h2>
+<p><a href="carbs.csv">下載逐筆醣量核對表（CSV）</a>。每筆均有 GI 來源、可查得的試驗醣量與試驗重量、採用的食物成分或試驗編號、每 100 克估值、生活單位及限制。計算時以原始資料換算，顯示值有四捨五入。</p>
 <ul>
-<li><strong>2008 平均</strong>收錄 24 筆跨研究平均值 <sup><a href="#ref1" aria-label="文獻 1">[1]</a></sup>。<strong>2021 樣本</strong>收錄 91 筆特定食物測試資料 <sup><a href="#ref2" aria-label="文獻 2">[2]</a>, <a href="#ref3" aria-label="文獻 3">[3]</a></sup>。合計 115 筆，包含同類食物的不同樣本。年份代表彙整出版年，地區代表研究地點。</li>
-<li><strong>台灣研究</strong>可篩出在台灣測試的樣本。食物名稱中有「台式」不代表研究在台灣進行。</li>
+<li><strong>55 筆試驗份量回推</strong>　以 2021 附表 1 同一筆的試驗可利用醣量除以試驗食物克數，再乘 100。這是推算的密度，適用於該試驗品項。附表註 3 提醒原文可能採乾重或濕重，不能將所有試驗克數直接當成煮熟後的重量。<sup><a href="#ref3" aria-label="文獻 3">[3]</a></sup></li>
+<li><strong>59 筆同類成分估算</strong>　42 筆參照 USDA SR28、14 筆參照台灣食品營養成分資料整理版，均以總碳水減纖維，另 3 筆採日本成分表的可利用碳水化合物質量值。用相近食物配對時，不代表 GI 研究所測品牌或品種的精確營養成分。<sup><a href="#ref9" aria-label="文獻 9">[9]</a>, <a href="#ref10" aria-label="文獻 10">[10]</a>, <a href="#ref11" aria-label="文獻 11">[11]</a></sup></li>
+<li><strong>1 筆同類總醣粗估</strong>　養樂多發酵乳的原表未列試驗重量，台灣同類稀釋發酵乳樣本未列纖維，僅以其總碳水 15.8 克／100 克暫估。請改用手邊產品的標示確認。<sup><a href="#ref10" aria-label="文獻 10">[10]</a></sup></li>
+<li><strong>生活單位</strong>　碗、杯、包、片與果實大小都是教學示例，重量參考國健署及 USDA 常見份量，部分採便於換算的指定重量。請以每張卡片列出的克數為準，並依實際可食重或包裝淨重調整。重量換算為「實際克數 × 每 100 克的估計可利用醣 ÷ 100」。<sup><a href="#ref8" aria-label="文獻 8">[8]</a>, <a href="#ref9" aria-label="文獻 9">[9]</a></sup></li>
+<li><strong>適用範圍</strong>　米粥濃稠度、麵條吸水程度和飲料配方差異都會影響估算。糖漿、配料、醬汁與其他食物須另計。輸入上限僅為防止誤填，沒有醫療安全界線的意義。</li>
+<li><strong>GI 來源</strong>　2008 年表 1 收錄的 24 筆平均值與 2021 附表 1 的 91 筆樣本合計 115 筆，含同名食物的不同版本。年份是彙整出版年。「台灣生產」依附表食品生產地欄篩選，不代表試驗地點或市售品牌現況。<sup><a href="#ref1" aria-label="文獻 1">[1]</a>, <a href="#ref2" aria-label="文獻 2">[2]</a>, <a href="#ref3" aria-label="文獻 3">[3]</a></sup></li>
 <li>GI 的「±」表示文獻所列平均值的標準誤，不能用來預測個人的血糖變動範圍。若找不到相符品項，可至<a target="_blank" rel="noopener noreferrer" href="https://glycemicindex.com/gi-search/">雪梨大學 GI 資料庫</a>查詢，缺少資料不代表 GI 為零。</li>
 <li><strong>GL 無法直接換算為血糖增加多少 mg/dL。</strong> 混合餐、藥物、活動量及個人差異都會影響餐後血糖。本工具供飲食衛教使用，無法據此決定胰島素劑量或調整用藥。糖尿病、慢性腎臟病或透析患者的飲食份量，請與照護團隊個別討論。</li>
 </ul>
@@ -140,5 +159,10 @@ table{width:100%;border-collapse:collapse;font-size:16px;margin:18px 0}th,td{pad
 <li id="ref4">Tey SL, et al. <a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/28972240/">Fruit form Influences Postprandial Glycemic Response in Elderly and Young Adults</a>. <em>J Nutr Health Aging</em>. 2017;21(8):887–891. <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.1007/s12603-017-0880-9">DOI 10.1007/s12603-017-0880-9</a>。</li>
 <li id="ref5">Barclay A. <a target="_blank" rel="noopener noreferrer" href="https://glycemicindex.com/2019/08/perspectives-with-dr-alan-barclay-7/">Perspectives with Dr Alan Barclay</a>. <em>Glycemic Index</em>. 2019 年 8 月。另見<a target="_blank" rel="noopener noreferrer" href="https://glycemicindex.com/2008/08/gi-symbol-news-with-alan-barclay-14/">每份 GL 的分級說明</a>。</li>
 <li id="ref6">衛生福利部台灣 e 院。<a target="_blank" rel="noopener noreferrer" href="https://sp1.hso.mohw.gov.tw/doctor/All/ShowDetail.php?q_no=155057">第 2 型糖尿病、營養標示及主食換算（問答 #155057）</a>。</li>
+<li id="ref7">衛生福利部食品藥物管理署。<a target="_blank" rel="noopener noreferrer" href="https://www.fda.gov.tw/tc/includes/GetFile.ashx?cid=42303&amp;id=f639057140744869584&amp;type=2#page=138">食品標示問答 Q4.7–4.11（PDF）</a>。台灣總碳水化合物、膳食纖維與糖的定義。</li>
+<li id="ref8">國民健康署。<a target="_blank" rel="noopener noreferrer" href="https://health.hpa.gov.tw/common/Download.ashx?f=eb37921f-41b6-4dbf-937e-d46fceb69132.pdf&amp;o=1.%E6%AF%8F%E6%97%A5%E9%A3%B2%E9%A3%9F%E6%8C%87%E5%8D%97%E6%89%8B%E5%86%8A.pdf">每日飲食指南手冊</a>。全穀雜糧類與家用飯碗的份量說明。</li>
+<li id="ref9">USDA. <a target="_blank" rel="noopener noreferrer" href="https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR/sr28/sr28_doc.pdf">National Nutrient Database for Standard Reference, Release 28</a>。<a target="_blank" rel="noopener noreferrer" href="https://github.com/maxsu/USDA-SR28/tree/e9cf1bca802131e6a16f0e3cd35b6361b9026b69">本次使用的資料副本</a>，以 NDB 編號核對營養素 205、291 及 WEIGHT 份量表。</li>
+<li id="ref10">衛生福利部食品藥物管理署。<a target="_blank" rel="noopener noreferrer" href="https://data.gov.tw/dataset/8543">食品營養成分資料集</a>及<a target="_blank" rel="noopener noreferrer" href="https://github.com/liao961120/Taiwan-FDA-nutrition/blob/da3bd63ee385638c7c490bc7999507ad70572b70/made/nutrition.csv">本次使用的第三方整理版</a>。以整合編號核對，資料快照可能與最新市售配方不同。</li>
+<li id="ref11">日本文部科學省。日本食品標準成分表（八訂）增補 2023 年。<a target="_blank" rel="noopener noreferrer" href="https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01093_10">白米全粥</a>、<a target="_blank" rel="noopener noreferrer" href="https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01128_7">熟蕎麥麵</a>、<a target="_blank" rel="noopener noreferrer" href="https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01039_7">熟烏龍麵</a>。</li>
 </ol>
 </section></article></main><footer><a href="index.html#check">查看原圖查證</a><a href="#top">回到頁首 ↑</a></footer></body></html>
